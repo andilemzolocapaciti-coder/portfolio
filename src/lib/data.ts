@@ -8,14 +8,14 @@ export const PROJECTS = [
     title: 'AI powered Sentiment Analyser',
     description: 'a web application that uses Artificial Intelligence to analyse text data. It automatically classifies feedback as positive, negative, or neutral, helping businesses make better, data-driven decisions.',
     image: PlaceHolderImages.find(img => img.id === 'project-1'),
-    liveDemoUrl: '#',
-    videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ', // Example video URL
+    liveDemoUrl: 'https://sentimatic.netlify.app/',
+    videoUrl: undefined,
     sourceCodeUrl: 'https://github.com/InnovHer/studio.git',
     tags: [],
   },
   {
     id: 2,
-    title: 'E-commerce Recommendation Engine',
+    title: 'AI learnMate',
     description: 'Developed a personalized recommendation system for an e-commerce platform, increasing user engagement and sales by 15%.',
     image: PlaceHolderImages.find(img => img.id === 'project-2'),
     liveDemoUrl: '#',
