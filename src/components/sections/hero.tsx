@@ -1,0 +1,45 @@
+import Link from "next/link";
+import Image from "next/image";
+import { Button } from "@/components/ui/button";
+import { Linkedin, ArrowDown } from "lucide-react";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
+
+export function Hero() {
+  const heroImage = PlaceHolderImages.find(img => img.id === 'hero-background');
+
+  return (
+    <section id="hero" className="relative h-[calc(100vh-4rem)] min-h-[500px] w-full">
+      {heroImage && (
+        <Image
+          src={heroImage.imageUrl}
+          alt={heroImage.description}
+          fill
+          className="object-cover"
+          priority
+          data-ai-hint={heroImage.imageHint}
+        />
+      )}
+      <div className="absolute inset-0 bg-background/50 backdrop-blur-sm"></div>
+      <div className="container relative z-10 flex h-full flex-col items-center justify-center text-center">
+        <h1 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl md:text-6xl lg:text-7xl">
+          Jane Doe
+        </h1>
+        <p className="mt-4 max-w-2xl text-lg text-foreground/90 md:text-xl">
+          Aspiring AI/ML Engineer | Bridging the gap between data and innovative solutions with a passion for building intelligent applications.
+        </p>
+        <div className="mt-8 flex flex-wrap justify-center gap-4">
+          <Button asChild size="lg">
+            <Link href="#projects">
+              View My Work <ArrowDown className="ml-2 h-4 w-4" />
+            </Link>
+          </Button>
+          <Button variant="secondary" asChild size="lg">
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
+              <Linkedin className="mr-2 h-4 w-4" /> LinkedIn Profile
+            </a>
+          </Button>
+        </div>
+      </div>
+    </section>
+  );
+}
