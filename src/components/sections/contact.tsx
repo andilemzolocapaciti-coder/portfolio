@@ -71,8 +71,8 @@ export function Contact() {
             <CardContent className="space-y-6">
               <div className="flex items-center gap-4">
                 <Mail className="h-6 w-6 text-primary" />
-                <a href="mailto:andile.mzolo@example.com" className="text-foreground hover:underline">
-                  andile.mzolo@example.com
+                <a href="mailto:andile.mzolo@capaciti.org.za" className="text-foreground hover:underline">
+                  andile.mzolo@capaciti.org.za
                 </a>
               </div>
               <div className="flex items-center gap-4">
