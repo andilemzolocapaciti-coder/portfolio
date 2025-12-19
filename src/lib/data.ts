@@ -6,7 +6,7 @@ export const PROJECTS = [
   {
     id: 1,
     title: 'AI powered Sentiment Analyser',
-    description: 'a web application that uses Artificial Intelligence to analyse text data such as reviews, survey responses, or support tickets. It automatically classifies feedback as positive, negative, or neutral, helping businesses make better, data-driven decisions.',
+    description: 'a web application that uses Artificial Intelligence to analyse text data. It automatically classifies feedback as positive, negative, or neutral, helping businesses make better, data-driven decisions.',
     image: PlaceHolderImages.find(img => img.id === 'project-1'),
     liveDemoUrl: '#',
     sourceCodeUrl: '#',
