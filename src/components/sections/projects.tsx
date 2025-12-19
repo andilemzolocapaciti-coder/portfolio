@@ -44,7 +44,7 @@ export function Projects() {
               </CardContent>
               <CardFooter className="flex justify-end gap-2">
                 <Button variant="ghost" size="sm" asChild>
-                  <Link href={project.sourceCodeUrl}>
+                  <Link href={project.sourceCodeUrl} target="_blank" rel="noopener noreferrer">
                     <Github className="mr-2 h-4 w-4" />
                     Source
                   </Link>
