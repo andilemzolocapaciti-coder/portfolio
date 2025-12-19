@@ -7,7 +7,7 @@ export function Skills() {
     <section id="skills">
       <div className="container">
         <div className="mb-12 text-center">
-          <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Technical Skills & Competencies</h2>
+          <h2 className="font-headline text-3xl font-bold tracking-tight text-accent-foreground sm:text-4xl">Technical Skills & Competencies</h2>
           <p className="mt-3 max-w-2xl mx-auto text-lg text-muted-foreground">
             My proficiency in various technologies and concepts in the AI/ML and web development space.
           </p>
