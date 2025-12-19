@@ -24,7 +24,7 @@ export const PROJECTS = [
   },
   {
     id: 3,
-    title: 'Interactive Project Dashboard',
+    title: 'AI Resume builder',
     description: 'A responsive dashboard for project management, featuring real-time updates, task tracking, and collaborative tools.',
     image: PlaceHolderImages.find(img => img.id === 'project-3'),
     liveDemoUrl: '#',
