@@ -34,7 +34,7 @@ export function Hero() {
             </Link>
           </Button>
           <Button variant="secondary" asChild size="lg">
-            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.linkedin.com/in/andile-mzolo-67a1963a1/" target="_blank" rel="noopener noreferrer">
               <Linkedin className="mr-2 h-4 w-4" /> LinkedIn Profile
             </a>
           </Button>
