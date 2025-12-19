@@ -77,11 +77,11 @@ export function Projects() {
                     </DialogContent>
                   </Dialog>
                 ) : (
-                  project.liveDemoUrl && (
+                  project.liveDemoUrl && project.liveDemoUrl !== '#' && (
                     <Button variant="default" size="sm" asChild>
                       <Link href={project.liveDemoUrl} target="_blank" rel="noopener noreferrer">
                         <ExternalLink className="mr-2 h-4 w-4" />
-                        Live Demo
+                        Test this project
                       </Link>
                     </Button>
                   )
