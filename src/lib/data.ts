@@ -9,7 +9,7 @@ export const PROJECTS = [
     description: 'a web application that uses Artificial Intelligence to analyse text data. It automatically classifies feedback as positive, negative, or neutral, helping businesses make better, data-driven decisions.',
     image: PlaceHolderImages.find(img => img.id === 'project-1'),
     liveDemoUrl: '#',
-    sourceCodeUrl: '#',
+    sourceCodeUrl: 'https://github.com/your-username/your-repo',
     tags: [],
   },
   {
@@ -18,7 +18,7 @@ export const PROJECTS = [
     description: 'Developed a personalized recommendation system for an e-commerce platform, increasing user engagement and sales by 15%.',
     image: PlaceHolderImages.find(img => img.id === 'project-2'),
     liveDemoUrl: '#',
-    sourceCodeUrl: '#',
+    sourceCodeUrl: 'https://github.com/your-username/your-repo',
     tags: ['Python', 'Flask', 'React', 'Firebase'],
   },
   {
@@ -27,7 +27,7 @@ export const PROJECTS = [
     description: 'A responsive dashboard for project management, featuring real-time updates, task tracking, and collaborative tools.',
     image: PlaceHolderImages.find(img => img.id === 'project-3'),
     liveDemoUrl: '#',
-    sourceCodeUrl: '#',
+    sourceCodeUrl: 'https://github.com/your-username/your-repo',
     tags: ['Next.js', 'Tailwind CSS', 'Supabase', 'Data Visualization'],
   },
 ];
