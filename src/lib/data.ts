@@ -25,7 +25,7 @@ export const PROJECTS = [
   {
     id: 3,
     title: 'AI Resume builder',
-    description: 'A responsive dashboard for project management, featuring real-time updates, task tracking, and collaborative tools.',
+    description: 'A smart AI resume generator that creates versatile resumes that meet user needs',
     image: PlaceHolderImages.find(img => img.id === 'project-3'),
     liveDemoUrl: '#',
     sourceCodeUrl: 'https://github.com/your-username/your-repo',
