@@ -18,7 +18,7 @@ export const PROJECTS = [
     title: 'AI learnMate',
     description: 'This AI Bot can analyze academic progress to identify knowledge gaps and suggest targeted study resources. The system can offer real-time assistance through intelligent tutoring and automated feedback. Additionally, it helps educators and institutions gain insights into student engagement and outcomes to improve learning strategies',
     image: PlaceHolderImages.find(img => img.id === 'project-2'),
-    liveDemoUrl: '#',
+    liveDemoUrl: 'https://cdn.botpress.cloud/webchat/v3.3/shareable.html?configUrl=https://files.bpcontent.cloud/2025/11/16/17/20251116171205-OIHOMNZ8.json',
     sourceCodeUrl: 'https://github.com/your-username/your-repo',
     tags: [],
   },
