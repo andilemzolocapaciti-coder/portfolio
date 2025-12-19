@@ -5,7 +5,7 @@ import { Database, BrainCircuit, BarChart } from 'lucide-react';
 export const PROJECTS = [
   {
     id: 1,
-    title: 'AI-Powered Data Analyzer',
+    title: 'AI powered Sentiment Analyser',
     description: 'A web application that uses machine learning to analyze and visualize complex datasets, providing actionable insights for businesses.',
     image: PlaceHolderImages.find(img => img.id === 'project-1'),
     liveDemoUrl: '#',
