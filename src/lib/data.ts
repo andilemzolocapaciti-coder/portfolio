@@ -20,7 +20,7 @@ export const PROJECTS = [
     image: PlaceHolderImages.find(img => img.id === 'project-2'),
     liveDemoUrl: '#',
     sourceCodeUrl: 'https://github.com/your-username/your-repo',
-    tags: ['Flask', 'React', 'Firebase'],
+    tags: [],
   },
   {
     id: 3,
