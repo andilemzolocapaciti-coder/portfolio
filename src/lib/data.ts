@@ -16,7 +16,7 @@ export const PROJECTS = [
   {
     id: 2,
     title: 'AI learnMate',
-    description: 'Developed a personalized recommendation system for an e-commerce platform, increasing user engagement and sales by 15%.',
+    description: 'This AI Bot can analyze academic progress to identify knowledge gaps and suggest targeted study resources. The system can offer real-time assistance through intelligent tutoring and automated feedback. Additionally, it helps educators and institutions gain insights into student engagement and outcomes to improve learning strategies',
     image: PlaceHolderImages.find(img => img.id === 'project-2'),
     liveDemoUrl: '#',
     sourceCodeUrl: 'https://github.com/your-username/your-repo',
