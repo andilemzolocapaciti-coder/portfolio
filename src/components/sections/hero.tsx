@@ -3,11 +3,9 @@ import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { Linkedin, ArrowDown } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 
 export function Hero() {
   const heroImage = PlaceHolderImages.find(img => img.id === 'hero-background');
-  const profileImage = PlaceHolderImages.find(img => img.id === 'profile');
 
   return (
     <section id="hero" className="relative h-[calc(100vh-4rem)] min-h-[500px] w-full">
@@ -23,12 +21,6 @@ export function Hero() {
       )}
       <div className="absolute inset-0 bg-background/50 backdrop-blur-sm"></div>
       <div className="container relative z-10 flex h-full flex-col items-center justify-center text-center">
-        {profileImage && (
-          <Avatar className="h-32 w-32 mb-6 border-4 border-background shadow-lg">
-            <AvatarImage src={profileImage.imageUrl} alt={profileImage.description} data-ai-hint={profileImage.imageHint} />
-            <AvatarFallback>AM</AvatarFallback>
-          </Avatar>
-        )}
         <h1 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl md:text-6xl lg:text-7xl">
           Hi, im Andile Mzolo
         </h1>
