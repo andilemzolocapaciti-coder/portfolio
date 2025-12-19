@@ -22,7 +22,7 @@ export function Hero() {
       <div className="absolute inset-0 bg-background/50 backdrop-blur-sm"></div>
       <div className="container relative z-10 flex h-full flex-col items-center justify-center text-center">
         <h1 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl md:text-6xl lg:text-7xl">
-          Jane Doe
+          Hi, im Andile Mzolo
         </h1>
         <p className="mt-4 max-w-2xl text-lg text-foreground/90 md:text-xl">
           Aspiring AI/ML Engineer | Bridging the gap between data and innovative solutions with a passion for building intelligent applications.
