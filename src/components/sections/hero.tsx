@@ -25,7 +25,7 @@ export function Hero() {
           Hi, im Andile Mzolo
         </h1>
         <p className="mt-4 max-w-2xl text-lg text-foreground/90 md:text-xl">
-          Aspiring AI/ML Engineer | Bridging the gap between data and innovative solutions with a passion for building intelligent applications.
+          Aspiring AI/ML engineer| passionate about continuous learning and building intelligent systems through hands-on projects.
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-4">
           <Button asChild size="lg">
