@@ -9,6 +9,7 @@ export const PROJECTS = [
     description: 'a web application that uses Artificial Intelligence to analyse text data. It automatically classifies feedback as positive, negative, or neutral, helping businesses make better, data-driven decisions.',
     image: PlaceHolderImages.find(img => img.id === 'project-1'),
     liveDemoUrl: '#',
+    videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ', // Example video URL
     sourceCodeUrl: 'https://github.com/InnovHer/studio.git',
     tags: [],
   },

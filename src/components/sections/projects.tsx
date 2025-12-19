@@ -4,7 +4,8 @@ import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "@/componen
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { PROJECTS } from "@/lib/data";
-import { Github, ExternalLink } from "lucide-react";
+import { Github, ExternalLink, Video } from "lucide-react";
+import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 
 export function Projects() {
   return (
@@ -43,18 +44,48 @@ export function Projects() {
                 </div>
               </CardContent>
               <CardFooter className="flex justify-end gap-2">
-                <Button variant="ghost" size="sm" asChild>
-                  <Link href={project.sourceCodeUrl} target="_blank" rel="noopener noreferrer">
-                    <Github className="mr-2 h-4 w-4" />
-                    Source
-                  </Link>
-                </Button>
-                <Button variant="default" size="sm" asChild>
-                  <Link href={project.liveDemoUrl}>
-                    <ExternalLink className="mr-2 h-4 w-4" />
-                    Live Demo
-                  </Link>
-                </Button>
+                {project.sourceCodeUrl && (
+                  <Button variant="ghost" size="sm" asChild>
+                    <Link href={project.sourceCodeUrl} target="_blank" rel="noopener noreferrer">
+                      <Github className="mr-2 h-4 w-4" />
+                      Source
+                    </Link>
+                  </Button>
+                )}
+
+                {project.videoUrl ? (
+                  <Dialog>
+                    <DialogTrigger asChild>
+                      <Button size="sm">
+                        <Video className="mr-2 h-4 w-4" />
+                        Watch Demo
+                      </Button>
+                    </DialogTrigger>
+                    <DialogContent className="max-w-3xl">
+                      <DialogHeader>
+                        <DialogTitle>{project.title} - Demo</DialogTitle>
+                      </DialogHeader>
+                      <div className="aspect-video">
+                        <iframe
+                          className="w-full h-full rounded-lg"
+                          src={project.videoUrl}
+                          title={`${project.title} video player`}
+                          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                          allowFullScreen
+                        ></iframe>
+                      </div>
+                    </DialogContent>
+                  </Dialog>
+                ) : (
+                  project.liveDemoUrl && (
+                    <Button variant="default" size="sm" asChild>
+                      <Link href={project.liveDemoUrl} target="_blank" rel="noopener noreferrer">
+                        <ExternalLink className="mr-2 h-4 w-4" />
+                        Live Demo
+                      </Link>
+                    </Button>
+                  )
+                )}
               </CardFooter>
             </Card>
           ))}
