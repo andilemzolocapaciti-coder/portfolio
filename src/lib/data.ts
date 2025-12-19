@@ -29,7 +29,7 @@ export const PROJECTS = [
     image: PlaceHolderImages.find(img => img.id === 'project-3'),
     liveDemoUrl: '#',
     sourceCodeUrl: 'https://github.com/your-username/your-repo',
-    tags: ['Next.js', 'Tailwind CSS', 'Supabase', 'Data Visualization'],
+    tags: [],
   },
 ];
 
