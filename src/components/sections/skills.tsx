@@ -21,11 +21,6 @@ export function Skills() {
                   <h3 className="text-sm font-semibold">{skill.name}</h3>
                 </CardContent>
               </Card>
-              <div className="absolute inset-0 flex items-center justify-center rounded-lg bg-primary/90 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-                <span className="font-headline text-3xl font-bold text-primary-foreground">
-                  {skill.level}%
-                </span>
-              </div>
             </div>
           ))}
         </div>
