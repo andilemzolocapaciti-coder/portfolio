@@ -55,11 +55,6 @@ export const SKILLS = [
         icon: Database,
     },
     {
-        name: "Tailwind CSS",
-        level: 95,
-        icon: TailwindIcon,
-    },
-    {
         name: "Machine Learning Concepts",
         level: 70,
         icon: BrainCircuit,
