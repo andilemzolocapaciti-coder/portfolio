@@ -53,7 +53,7 @@ export function Contact() {
   }, [state, toast]);
 
   return (
-    <section id="contact" className="bg-background">
+    <section id="contact">
       <div className="container">
         <div className="mb-12 text-center">
           <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Contact Me</h2>

@@ -6,7 +6,7 @@ export function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="w-full border-t bg-card">
+    <footer className="w-full border-t bg-transparent">
       <div className="container flex flex-col items-center justify-between gap-4 py-6 sm:flex-row">
         <p className="text-sm text-muted-foreground">
           &copy; {currentYear} Apex Portfolio. All rights reserved.

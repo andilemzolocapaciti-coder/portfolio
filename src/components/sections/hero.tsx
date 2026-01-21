@@ -6,25 +6,13 @@ import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Avatar, AvatarImage, AvatarFallback } from "@/components/ui/avatar";
 
 export function Hero() {
-  const heroImage = PlaceHolderImages.find(img => img.id === 'hero-background');
   const profileImage = PlaceHolderImages.find(img => img.id === 'profile');
 
   return (
-    <section id="hero" className="relative h-[calc(100vh-4rem)] min-h-[500px] w-full">
-      {heroImage && (
-        <Image
-          src={heroImage.imageUrl}
-          alt={heroImage.description}
-          fill
-          className="object-cover"
-          priority
-          data-ai-hint={heroImage.imageHint}
-        />
-      )}
-      <div className="absolute inset-0 bg-background/50 backdrop-blur-sm"></div>
-      <div className="container relative z-10 flex h-full items-center">
+    <section id="hero" className="h-[calc(100vh-4rem)] min-h-[500px] w-full">
+      <div className="container flex h-full items-center">
         <div className="grid max-w-5xl mx-auto grid-cols-1 items-center gap-8 md:grid-cols-2">
-            <div className="flex justify-center">
+            <div className="flex justify-center md:order-2">
                 {profileImage && (
                 <Avatar className="h-48 w-48 lg:h-64 lg:w-64 border-4 border-background shadow-lg">
                     <AvatarImage src={profileImage.imageUrl} alt={profileImage.description} data-ai-hint={profileImage.imageHint} />
@@ -32,7 +20,7 @@ export function Hero() {
                 </Avatar>
                 )}
             </div>
-            <div className="text-center md:text-left">
+            <div className="text-center md:text-left md:order-1">
                 <h1 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl md:text-6xl lg:text-7xl">
                 Hi, im Andile Mzolo
                 </h1>
