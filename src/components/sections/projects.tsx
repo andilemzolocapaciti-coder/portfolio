@@ -19,7 +19,7 @@ export function Projects() {
         </div>
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
           {PROJECTS.map((project) => (
-            <Card key={project.id} className="flex flex-col overflow-hidden transition-all hover:shadow-lg hover:-translate-y-1">
+            <Card key={project.id} className="flex flex-col overflow-hidden transition-all hover:shadow-lg hover:-translate-y-1 bg-card/70 backdrop-blur-sm">
               {project.image && (
                 <div className="aspect-video overflow-hidden">
                    <Image

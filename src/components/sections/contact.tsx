@@ -62,7 +62,7 @@ export function Contact() {
           </p>
         </div>
         <div className="grid gap-12 md:grid-cols-2">
-           <Card>
+           <Card className="bg-card/70 backdrop-blur-sm">
             <CardHeader>
               <CardTitle>Get In Touch</CardTitle>
               <CardDescription>
@@ -88,7 +88,7 @@ export function Contact() {
               </div>
             </CardContent>
           </Card>
-          <Card>
+          <Card className="bg-card/70 backdrop-blur-sm">
             <CardHeader>
                 <CardTitle>Send a Message</CardTitle>
                 <CardDescription>

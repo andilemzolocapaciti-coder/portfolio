@@ -16,7 +16,7 @@ export function Skills() {
         <div className="mx-auto grid max-w-5xl grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4">
           {SKILLS.map((skill) => (
             <div key={skill.name} className="group relative">
-              <Card className="h-full w-full overflow-hidden transition-all duration-300 group-hover:shadow-xl">
+              <Card className="h-full w-full overflow-hidden transition-all duration-300 group-hover:shadow-xl bg-card/70 backdrop-blur-sm">
                 <CardContent className="flex h-32 flex-col items-center justify-center gap-2 p-4 text-center">
                   <skill.icon className="h-8 w-8 text-primary transition-all duration-300 group-hover:h-10 group-hover:w-10" />
                   <h3 className="text-sm font-semibold">{skill.name}</h3>
