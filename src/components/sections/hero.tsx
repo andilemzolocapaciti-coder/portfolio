@@ -22,7 +22,7 @@ export function Hero() {
             </div>
             <div className="text-center md:text-left md:order-1">
                 <h1 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl md:text-6xl lg:text-7xl">
-                Hi, im Andile Mzolo
+                Hi, Im Andile Mzolo
                 </h1>
                 <p className="mt-4 max-w-2xl text-lg text-foreground/90 md:text-xl mx-auto md:mx-0">
                 Aspiring AI/ML engineer| passionate about continuous learning and building intelligent systems through hands-on projects.
