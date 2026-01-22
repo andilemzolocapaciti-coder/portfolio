@@ -39,6 +39,12 @@ const nextConfig: NextConfig = {
         hostname: 'www.ingeniux.com',
         port: '',
         pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'i.ibb.co',
+        port: '',
+        pathname: '/**',
       }
     ],
   },

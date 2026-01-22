@@ -21,13 +21,13 @@
     {
       "id": "project-3",
       "description": "Image for accessibility app project",
-      "imageUrl": "https://www.ingeniux.com/Images/Strategies/Website-Accessibility-pillar.jpg",
+      "imageUrl": "https://i.imgur.com/L0DEoMz.png",
       "imageHint": "accessibility"
     },
     {
       "id": "profile",
       "description": "Andile Mzolo profile picture",
-      "imageUrl": "https://i.imgur.com/5u2t3u4.png",
+      "imageUrl": "https://i.ibb.co/3s3wj63/Andile-pic.png",
       "imageHint": "profile picture"
     }
   ]
