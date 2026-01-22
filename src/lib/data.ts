@@ -22,6 +22,16 @@ export const PROJECTS = [
     sourceCodeUrl: 'https://github.com/your-username/your-repo',
     tags: [],
   },
+  {
+    id: 3,
+    title: 'An Accessibility app',
+    description: 'Sensebridge is an all-in-one accessibility app that aids Deaf and Partially Visually impaired users. Through the use of haptic feedback and AI multi sensory feedback to increase the independence of users.',
+    image: PlaceHolderImages.find(img => img.id === 'project-3'),
+    liveDemoUrl: 'https://aura-connect-31ffdab4.base44.app/Home',
+    videoUrl: undefined,
+    sourceCodeUrl: undefined,
+    tags: ["React", "AI", "Accessibility", "Haptic Feedback"],
+  },
 ];
 
 export const SKILLS = [
