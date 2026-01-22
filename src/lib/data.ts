@@ -41,7 +41,7 @@ export const SKILLS = [
         icon: ReactIcon,
     },
     {
-        name: "Node.js / Express",
+        name: "Programming",
         level: 85,
         icon: NodejsIcon,
     },
