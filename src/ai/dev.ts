@@ -1,4 +1,4 @@
-import { Mail, Phone, Linkedin } from 'lucide-react';
+import { Mail, Linkedin } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { Card, CardContent, CardHeader, CardTitle } from '../ui/card';
@@ -24,10 +24,6 @@ export function Contact() {
                         <a href="mailto:andile.mzolo@example.com" className="text-foreground hover:underline">
                             andile.mzolo@example.com
                         </a>
-                    </div>
-                    <div className="flex items-center gap-4">
-                        <Phone className="h-6 w-6 text-primary" />
-                        <span className="text-foreground">(+27) 81 234 5678</span>
                     </div>
                     <div className="flex items-center gap-4">
                         <Linkedin className="h-6 w-6 text-primary" />

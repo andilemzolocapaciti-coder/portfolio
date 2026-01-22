@@ -2,7 +2,7 @@
 import { useActionState } from 'react';
 import { useFormStatus } from 'react-dom';
 import { useEffect } from 'react';
-import { Mail, Phone, Linkedin, Send, Loader2 } from 'lucide-react';
+import { Mail, Linkedin, Send, Loader2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
@@ -75,10 +75,6 @@ export function Contact() {
                 <a href="mailto:andile.mzolo@capaciti.org.za" className="text-foreground hover:underline">
                   andile.mzolo@capaciti.org.za
                 </a>
-              </div>
-              <div className="flex items-center gap-4">
-                <Phone className="h-6 w-6 text-primary" />
-                <span className="text-foreground">(+27) 81 234 5678</span>
               </div>
               <div className="flex items-center gap-4">
                 <Linkedin className="h-6 w-6 text-primary" />
