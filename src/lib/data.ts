@@ -25,7 +25,7 @@ export const PROJECTS = [
   {
     id: 3,
     title: 'An Accessibility app',
-    description: 'A smart AI resume generator that creates versatile resumes that meet user needs',
+    description: 'Sensebridge is an all-in-one accessibility app that aids Deaf and Partially Visually impaired users. Through the use of haptic feedback and AI multi sensory feedback to increase the independence of users.',
     image: PlaceHolderImages.find(img => img.id === 'project-3'),
     liveDemoUrl: 'https://capeitinitiative.sharepoint.com/:u:/s/KZN_Service_DeskAI_Oct2025-InnovHer/IQCCSHQ8ifsIQJd5cp4v9_74ARkgtKyjYcCtJzKY8qBp04E?e=6KOZfe',
     sourceCodeUrl: 'https://github.com/andilemzolocapaciti-coder/studio.git',
