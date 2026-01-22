@@ -2,7 +2,7 @@
 import { useActionState } from 'react';
 import { useFormStatus } from 'react-dom';
 import { useEffect } from 'react';
-import { Mail, Linkedin, Send, Loader2 } from 'lucide-react';
+import { Mail, Linkedin, Send, Loader2, MapPin } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
@@ -81,6 +81,10 @@ export function Contact() {
                 <a href="https://www.linkedin.com/in/andile-mzolo-67a1963a1/" target="_blank" rel="noopener noreferrer" className="text-foreground hover:underline">
                   LinkedIn Profile
                 </a>
+              </div>
+              <div className="flex items-center gap-4">
+                <MapPin className="h-6 w-6 text-primary" />
+                <span className="text-foreground">Durban, South Africa</span>
               </div>
             </CardContent>
           </Card>
