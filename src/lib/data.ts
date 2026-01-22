@@ -30,7 +30,7 @@ export const PROJECTS = [
     liveDemoUrl: 'https://aura-connect-31ffdab4.base44.app/Home',
     videoUrl: undefined,
     sourceCodeUrl: undefined,
-    tags: ["Haptic Feedback"],
+    tags: [],
   },
 ];
 
