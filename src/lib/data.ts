@@ -24,7 +24,7 @@ export const PROJECTS = [
   },
   {
     id: 3,
-    title: 'AI Resume builder',
+    title: 'An Accessibility app',
     description: 'A smart AI resume generator that creates versatile resumes that meet user needs',
     image: PlaceHolderImages.find(img => img.id === 'project-3'),
     liveDemoUrl: 'https://capeitinitiative.sharepoint.com/:u:/s/KZN_Service_DeskAI_Oct2025-InnovHer/IQCCSHQ8ifsIQJd5cp4v9_74ARkgtKyjYcCtJzKY8qBp04E?e=6KOZfe',
