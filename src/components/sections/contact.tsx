@@ -2,7 +2,7 @@
 import { useActionState } from 'react';
 import { useFormStatus } from 'react-dom';
 import { useEffect } from 'react';
-import { Mail, Phone, Linkedin, Send, Loader2 } from 'lucide-react';
+import { Mail, Linkedin, Send, Loader2, MapPin } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
@@ -53,7 +53,7 @@ export function Contact() {
   }, [state, toast]);
 
   return (
-    <section id="contact" className="bg-background">
+    <section id="contact">
       <div className="container">
         <div className="mb-12 text-center">
           <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Contact Me</h2>
@@ -62,7 +62,7 @@ export function Contact() {
           </p>
         </div>
         <div className="grid gap-12 md:grid-cols-2">
-           <Card>
+           <Card className="bg-card/70 backdrop-blur-sm">
             <CardHeader>
               <CardTitle>Get In Touch</CardTitle>
               <CardDescription>
@@ -77,18 +77,18 @@ export function Contact() {
                 </a>
               </div>
               <div className="flex items-center gap-4">
-                <Phone className="h-6 w-6 text-primary" />
-                <span className="text-foreground">(+27) 81 234 5678</span>
-              </div>
-              <div className="flex items-center gap-4">
                 <Linkedin className="h-6 w-6 text-primary" />
                 <a href="https://www.linkedin.com/in/andile-mzolo-67a1963a1/" target="_blank" rel="noopener noreferrer" className="text-foreground hover:underline">
                   LinkedIn Profile
                 </a>
               </div>
+              <div className="flex items-center gap-4">
+                <MapPin className="h-6 w-6 text-primary" />
+                <span className="text-foreground">Durban, South Africa</span>
+              </div>
             </CardContent>
           </Card>
-          <Card>
+          <Card className="bg-card/70 backdrop-blur-sm">
             <CardHeader>
                 <CardTitle>Send a Message</CardTitle>
                 <CardDescription>

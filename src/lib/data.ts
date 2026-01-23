@@ -24,11 +24,12 @@ export const PROJECTS = [
   },
   {
     id: 3,
-    title: 'AI Resume builder',
-    description: 'A smart AI resume generator that creates versatile resumes that meet user needs',
+    title: 'An Accessibility app',
+    description: 'Sensebridge is an all-in-one accessibility app that aids Deaf and Partially Visually impaired users. Through the use of haptic feedback and AI multi sensory feedback to increase the independence of users.',
     image: PlaceHolderImages.find(img => img.id === 'project-3'),
-    liveDemoUrl: '#',
-    sourceCodeUrl: 'https://github.com/andilemzolocapaciti-coder/studio.git',
+    liveDemoUrl: 'https://aura-connect-31ffdab4.base44.app/Home',
+    videoUrl: undefined,
+    sourceCodeUrl: undefined,
     tags: [],
   },
 ];
@@ -40,7 +41,7 @@ export const SKILLS = [
         icon: ReactIcon,
     },
     {
-        name: "Node.js / Express",
+        name: "Programming",
         level: 85,
         icon: NodejsIcon,
     },
@@ -53,11 +54,6 @@ export const SKILLS = [
         name: "Databases (SQL/NoSQL)",
         level: 75,
         icon: Database,
-    },
-    {
-        name: "Tailwind CSS",
-        level: 95,
-        icon: TailwindIcon,
     },
     {
         name: "Machine Learning Concepts",
