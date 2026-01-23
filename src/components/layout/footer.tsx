@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Github, Linkedin, Twitter } from "lucide-react";
+import { Github, Linkedin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export function Footer() {
@@ -12,12 +12,6 @@ export function Footer() {
           &copy; {currentYear} Apex Portfolio. All rights reserved.
         </p>
         <div className="flex items-center gap-2">
-          <Button variant="ghost" size="icon" asChild>
-            <Link href="https://twitter.com" target="_blank" rel="noopener noreferrer">
-              <Twitter className="h-5 w-5" />
-              <span className="sr-only">Twitter</span>
-            </Link>
-          </Button>
           <Button variant="ghost" size="icon" asChild>
             <Link href="https://github.com" target="_blank" rel="noopener noreferrer">
               <Github className="h-5 w-5" />
