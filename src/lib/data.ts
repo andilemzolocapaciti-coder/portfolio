@@ -8,7 +8,7 @@ export const PROJECTS = [
     title: 'AI powered Sentiment Analyser',
     description: 'a web application that uses Artificial Intelligence to analyse text data. It automatically classifies feedback as positive, negative, or neutral, helping businesses make better, data-driven decisions.',
     image: PlaceHolderImages.find(img => img.id === 'project-1'),
-    liveDemoUrl: 'httpsim://sentimatic.netlify.app/',
+    liveDemoUrl: 'https://sentimatic.netlify.app/',
     videoUrl: undefined,
     sourceCodeUrl: 'https://github.com/InnovHer/studio.git',
     tags: [],
