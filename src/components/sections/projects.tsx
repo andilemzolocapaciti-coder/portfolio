@@ -78,28 +78,12 @@ export function Projects() {
                   </Dialog>
                 ) : (
                   project.liveDemoUrl && (
-                    <Dialog>
-                      <DialogTrigger asChild>
-                        <Button size="sm">
-                          <ExternalLink className="mr-2 h-4 w-4" />
-                          Test this project
-                        </Button>
-                      </DialogTrigger>
-                      <DialogContent className="max-w-5xl w-full h-[90vh] flex flex-col">
-                        <DialogHeader>
-                          <DialogTitle>{project.title} - Live Demo</DialogTitle>
-                        </DialogHeader>
-                        <div className="flex-grow border rounded-lg overflow-hidden">
-                          <iframe
-                            className="w-full h-full"
-                            src={project.liveDemoUrl}
-                            title={`${project.title} live demo`}
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                            allowFullScreen
-                          ></iframe>
-                        </div>
-                      </DialogContent>
-                    </Dialog>
+                    <Button size="sm" asChild>
+                      <Link href={project.liveDemoUrl} target="_blank" rel="noopener noreferrer">
+                        <ExternalLink className="mr-2 h-4 w-4" />
+                        Test this project
+                      </Link>
+                    </Button>
                   )
                 )}
               </CardFooter>
